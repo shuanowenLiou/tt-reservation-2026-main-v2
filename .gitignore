@@ -1,0 +1,70 @@
+# --- User Specified Rules ---
+
+# 1. Secrets (Critical)
+.streamlit/secrets.toml
+*.env
+
+# 2. Database & Data
+*.db
+*.sqlite
+backups/
+
+# 3. User Uploads & Generated Content
+uploads/
+email_previews/
+
+# 4. System & Environment
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+
+# --- Additional Standard Python/Project Ignores ---
+
+# Python distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual Environments (Common names)
+venv/
+env/
+ENV/
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+Thumbs.db
+desktop.ini
+
+# Logs & Test Outputs
+*.log
+*_output.txt
+*_result.txt
+
+# Streamlit
+.st_cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary Files
+temp_*.png
+temp_*.jpg
+temp_*.pdf
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Archive folders (old code)
+_archive/
+.archive_*
